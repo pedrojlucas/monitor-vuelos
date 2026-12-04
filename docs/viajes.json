@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03",
+ "generado": "2026-12-04",
  "moneda": "EUR",
  "nota": "Precios de Google Flights (vía SerpApi), ida y vuelta, 1 adulto, turista, SIN maleta facturada. 'evolucion' incluye el historial que da Google para esas mismas fechas.",
  "viajes": [
@@ -10,7 +10,7 @@
    "max_escalas": 1,
    "mejor": {
     "clave": "MAD-PDX 2027-03-01→2027-03-07",
-    "precio_actual": 811.0,
+    "precio_actual": 812.0,
     "nivel_google": "typical"
    },
    "opciones": [
@@ -20,8 +20,8 @@
      "destino": "PDX",
      "salida": "2027-03-01",
      "regreso": "2027-03-07",
-     "precio_actual": 811.0,
-     "visto_el": "2026-12-03",
+     "precio_actual": 812.0,
+     "visto_el": "2026-12-04",
      "precio_hace_7_dias": 729.0,
      "minimo_visto": 725.0,
      "nivel_google": "typical",
@@ -31,21 +31,21 @@
      ],
      "mejores_opciones": [
       {
-       "precio": 811.0,
+       "precio": 812.0,
        "aerolinea": "United",
        "escalas": 1,
        "duracion_min": 1201,
        "aeropuertos": "MAD-PDX"
       },
       {
-       "precio": 831.0,
+       "precio": 832.0,
        "aerolinea": "American",
        "escalas": 1,
        "duracion_min": 1026,
        "aeropuertos": "MAD-PDX"
       },
       {
-       "precio": 831.0,
+       "precio": 832.0,
        "aerolinea": "Iberia / American",
        "escalas": 1,
        "duracion_min": 1259,
@@ -109,6 +109,10 @@
       {
        "fecha": "2026-12-03",
        "precio": 811.0
+      },
+      {
+       "fecha": "2026-12-04",
+       "precio": 812.0
       }
      ],
      "terminado": false
@@ -119,8 +123,8 @@
      "destino": "PDX",
      "salida": "2027-03-08",
      "regreso": "2027-03-14",
-     "precio_actual": 847.0,
-     "visto_el": "2026-12-03",
+     "precio_actual": 848.0,
+     "visto_el": "2026-12-04",
      "precio_hace_7_dias": 754.0,
      "minimo_visto": 746.0,
      "nivel_google": "typical",
@@ -130,7 +134,7 @@
      ],
      "mejores_opciones": [
       {
-       "precio": 847.0,
+       "precio": 848.0,
        "aerolinea": "KLM",
        "escalas": 1,
        "duracion_min": 855,
@@ -138,16 +142,16 @@
       },
       {
        "precio": 856.0,
-       "aerolinea": "American",
+       "aerolinea": "Delta",
        "escalas": 1,
-       "duracion_min": 1049,
+       "duracion_min": 1137,
        "aeropuertos": "MAD-PDX"
       },
       {
        "precio": 856.0,
        "aerolinea": "Delta",
        "escalas": 1,
-       "duracion_min": 1137,
+       "duracion_min": 1247,
        "aeropuertos": "MAD-PDX"
       }
      ],
@@ -204,6 +208,10 @@
       {
        "fecha": "2026-12-03",
        "precio": 847.0
+      },
+      {
+       "fecha": "2026-12-04",
+       "precio": 848.0
       }
      ],
      "terminado": false
