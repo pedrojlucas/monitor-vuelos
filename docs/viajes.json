@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-08",
  "moneda": "EUR",
  "nota": "Precios de Google Flights (vía SerpApi), ida y vuelta, 1 adulto, turista, SIN maleta facturada. 'evolucion' incluye el historial que da Google para esas mismas fechas.",
  "viajes": [
@@ -21,8 +21,8 @@
      "salida": "2027-03-01",
      "regreso": "2027-03-07",
      "precio_actual": 812.0,
-     "visto_el": "2026-12-07",
-     "precio_hace_7_dias": 725.0,
+     "visto_el": "2026-12-08",
+     "precio_hace_7_dias": 729.0,
      "minimo_visto": 725.0,
      "nivel_google": "typical",
      "rango_tipico": [
@@ -125,6 +125,10 @@
       {
        "fecha": "2026-12-07",
        "precio": 812.0
+      },
+      {
+       "fecha": "2026-12-08",
+       "precio": 812.0
       }
      ],
      "terminado": false
@@ -135,9 +139,9 @@
      "destino": "PDX",
      "salida": "2027-03-08",
      "regreso": "2027-03-14",
-     "precio_actual": 847.0,
-     "visto_el": "2026-12-07",
-     "precio_hace_7_dias": 746.0,
+     "precio_actual": 848.0,
+     "visto_el": "2026-12-08",
+     "precio_hace_7_dias": 847.0,
      "minimo_visto": 746.0,
      "nivel_google": "typical",
      "rango_tipico": [
@@ -146,24 +150,24 @@
      ],
      "mejores_opciones": [
       {
-       "precio": 847.0,
-       "aerolinea": "United",
-       "escalas": 1,
-       "duracion_min": 1107,
-       "aeropuertos": "MAD-PDX"
-      },
-      {
-       "precio": 847.0,
+       "precio": 848.0,
        "aerolinea": "KLM",
        "escalas": 1,
        "duracion_min": 855,
        "aeropuertos": "MAD-PDX"
       },
       {
-       "precio": 847.0,
+       "precio": 857.0,
+       "aerolinea": "American",
+       "escalas": 1,
+       "duracion_min": 1049,
+       "aeropuertos": "MAD-PDX"
+      },
+      {
+       "precio": 857.0,
        "aerolinea": "United",
        "escalas": 1,
-       "duracion_min": 1192,
+       "duracion_min": 1107,
        "aeropuertos": "MAD-PDX"
       }
      ],
@@ -214,6 +218,10 @@
        "precio": 746.0
       },
       {
+       "fecha": "2026-12-01",
+       "precio": 847.0
+      },
+      {
        "fecha": "2026-12-02",
        "precio": 847.0
       },
@@ -223,7 +231,7 @@
       },
       {
        "fecha": "2026-12-04",
-       "precio": 848.0
+       "precio": 847.0
       },
       {
        "fecha": "2026-12-05",
@@ -236,6 +244,10 @@
       {
        "fecha": "2026-12-07",
        "precio": 847.0
+      },
+      {
+       "fecha": "2026-12-08",
+       "precio": 848.0
       }
      ],
      "terminado": false
