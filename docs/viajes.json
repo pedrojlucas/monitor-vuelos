@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13",
+ "generado": "2026-12-14",
  "moneda": "EUR",
  "nota": "Precios de Google Flights (vía SerpApi), ida y vuelta, 1 adulto, turista, SIN maleta facturada. 'evolucion' incluye el historial que da Google para esas mismas fechas.",
  "viajes": [
@@ -21,7 +21,7 @@
      "salida": "2027-03-01",
      "regreso": "2027-03-07",
      "precio_actual": 812.0,
-     "visto_el": "2026-12-13",
+     "visto_el": "2026-12-14",
      "precio_hace_7_dias": 812.0,
      "minimo_visto": 725.0,
      "nivel_google": "typical",
@@ -149,6 +149,10 @@
       {
        "fecha": "2026-12-13",
        "precio": 812.0
+      },
+      {
+       "fecha": "2026-12-14",
+       "precio": 812.0
       }
      ],
      "terminado": false
@@ -160,7 +164,7 @@
      "salida": "2027-03-08",
      "regreso": "2027-03-14",
      "precio_actual": 857.0,
-     "visto_el": "2026-12-13",
+     "visto_el": "2026-12-14",
      "precio_hace_7_dias": 847.0,
      "minimo_visto": 746.0,
      "nivel_google": "typical",
@@ -287,6 +291,10 @@
       },
       {
        "fecha": "2026-12-13",
+       "precio": 857.0
+      },
+      {
+       "fecha": "2026-12-14",
        "precio": 857.0
       }
      ],
