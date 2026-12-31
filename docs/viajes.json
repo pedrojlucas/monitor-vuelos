@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30",
+ "generado": "2026-12-31",
  "moneda": "EUR",
  "nota": "Precios de Google Flights (vía SerpApi), ida y vuelta, 1 adulto, turista, SIN maleta facturada. 'evolucion' incluye el historial que da Google para esas mismas fechas.",
  "viajes": [
@@ -10,7 +10,7 @@
    "max_escalas": 1,
    "mejor": {
     "clave": "MAD-PDX 2027-03-01→2027-03-07",
-    "precio_actual": 833.0,
+    "precio_actual": 829.0,
     "nivel_google": "typical"
    },
    "opciones": [
@@ -20,8 +20,8 @@
      "destino": "PDX",
      "salida": "2027-03-01",
      "regreso": "2027-03-07",
-     "precio_actual": 833.0,
-     "visto_el": "2026-12-30",
+     "precio_actual": 829.0,
+     "visto_el": "2026-12-31",
      "precio_hace_7_dias": 833.0,
      "minimo_visto": 725.0,
      "nivel_google": "typical",
@@ -31,14 +31,7 @@
      ],
      "mejores_opciones": [
       {
-       "precio": 833.0,
-       "aerolinea": "American",
-       "escalas": 1,
-       "duracion_min": 1026,
-       "aeropuertos": "MAD-PDX"
-      },
-      {
-       "precio": 833.0,
+       "precio": 829.0,
        "aerolinea": "KLM",
        "escalas": 1,
        "duracion_min": 855,
@@ -46,9 +39,16 @@
       },
       {
        "precio": 833.0,
-       "aerolinea": "United",
+       "aerolinea": "Delta",
        "escalas": 1,
-       "duracion_min": 1194,
+       "duracion_min": 1128,
+       "aeropuertos": "MAD-PDX"
+      },
+      {
+       "precio": 833.0,
+       "aerolinea": "American",
+       "escalas": 1,
+       "duracion_min": 1026,
        "aeropuertos": "MAD-PDX"
       }
      ],
@@ -216,7 +216,11 @@
       },
       {
        "fecha": "2026-12-30",
-       "precio": 833.0
+       "precio": 829.0
+      },
+      {
+       "fecha": "2026-12-31",
+       "precio": 829.0
       }
      ],
      "terminado": false
@@ -228,7 +232,7 @@
      "salida": "2027-03-08",
      "regreso": "2027-03-14",
      "precio_actual": 848.0,
-     "visto_el": "2026-12-30",
+     "visto_el": "2026-12-31",
      "precio_hace_7_dias": 858.0,
      "minimo_visto": 746.0,
      "nivel_google": "typical",
@@ -423,6 +427,10 @@
       },
       {
        "fecha": "2026-12-30",
+       "precio": 848.0
+      },
+      {
+       "fecha": "2026-12-31",
        "precio": 848.0
       }
      ],
